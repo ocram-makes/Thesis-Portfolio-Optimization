@@ -1,6 +1,4 @@
-# Thesis-Portfolio-Optimization
-R codebase for my statistics thesis: "Statistical analysis of risk allocation strategies in multi-asset portfolios"
-# Portfolio Optimization via Machine Learning (HRP & HERC) vs Traditional Models
+# R codebase for my statistics thesis: "Statistical analysis of risk allocation strategies in multi-asset portfolios"
 
 ## Project Overview
 The project empirically tests the performance of **Machine Learning-based portfolio optimization algorithms** against traditional risk-based models during a highly volatile macroeconomic period (April 2022 - March 2026).
