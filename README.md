@@ -3,7 +3,7 @@ R codebase for my statistics thesis: "Statistical analysis of risk allocation st
 # Portfolio Optimization via Machine Learning (HRP & HERC) vs Traditional Models
 
 ## Project Overview
-This repository contains the R codebase developed for my Quantitative Finance Master's Thesis. The project empirically tests the performance of **Machine Learning-based portfolio optimization algorithms** against traditional risk-based models during a highly volatile macroeconomic period (April 2022 - March 2026).
+The project empirically tests the performance of **Machine Learning-based portfolio optimization algorithms** against traditional risk-based models during a highly volatile macroeconomic period (April 2022 - March 2026).
 
 The analysis demonstrates how traditional models (like Markowitz's Mean-Variance) fail in stress scenarios due to the breakdown of stock-bond correlations and non-normal return distributions (fat tails). To solve this, the project implements **Hierarchical Risk Parity (HRP)** and **Hierarchical Equal Risk Contribution (HERC)** using unsupervised learning to allocate capital without the need to invert an unstable covariance matrix.
 
